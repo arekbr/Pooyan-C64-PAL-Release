@@ -1,0 +1,60 @@
+POOYAN
+Commodore 64  /  PAL  /  EasyFlash  /  One player
+=================================================
+
+GET STARTED
+
+Start the C64 with the cartridge attached. In VICE, choose a PAL C64
+and attach pooyan.crt as a cartridge. The game starts in Free Play.
+
+Plug a joystick into port 2. On the title screen, release FIRE and
+press it again to play. You start with three lives.
+
+CONTROLS
+
+    Joystick port 2     C64 keyboard     Action
+    FIRE                F1               Start
+    Up                  W                Raise the basket
+    Down                S                Lower the basket
+    FIRE                SPACE            Shoot or throw meat
+
+For keyboard play, leave both joysticks centred with the buttons up.
+
+SAVE THE PIGLETS
+
+Ride the basket up and down the rope. A wolf can block an arrow with
+its shield. Aim a little higher and burst the balloon instead.
+
+Watch your back. A wolf that lands safely can climb a ladder and
+snatch you out of the basket. Wait for a gap before you pass.
+
+When meat appears at the top of the rope, ride up to take it. You
+can carry it down in the basket. Line up a few wolves before you
+press FIRE. One throw can bring them all down.
+
+In the next round the wolves rise from the ground. Keep them off
+the ledge or they will roll a boulder down on you. There is a bonus
+stage after every second round.
+
+HIGH SCORES
+
+Enter three initials. Move up or down to choose a letter, centre the
+stick and press FIRE. Resetting the C64 clears your scores.
+
+CREDITS
+
+Original arcade game Pooyan designed by Tokuro Fujiwara.
+Original game (C) Konami 1982.
+
+Built with Oscar64 by drmortalwombat and contributors.
+See GPL-3.0.txt in the player ZIP for the license supplied with Oscar64.
+Tested with x64sc from VICE.
+
+LICENSE
+
+Our own code is available under the MIT License. See LICENSE in the
+player ZIP. It does not cover the Pooyan name, characters, graphics,
+sound or level data. Those belong to their owners.
+
+This is a free fan-made port, not affiliated with or endorsed by
+Konami.

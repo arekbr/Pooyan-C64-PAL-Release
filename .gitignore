@@ -1,0 +1,10 @@
+/assets/
+/build/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+/rom/
+/roms/
+*.vsf

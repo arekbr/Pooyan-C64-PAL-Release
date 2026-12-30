@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "files": {
+    "assets/font.h": {
+      "bytes": 1890,
+      "sha256": "76afc0f9af6dec4ca04fbb43eed53ffdaf45587d5dc41c25eb6fb63fd91bf34c"
+    },
+    "assets/geometry.h": {
+      "bytes": 2078,
+      "sha256": "fb9809e7cb3140ccb3b239a9d6672db38ca56b5f74151adfe7ebc076bc35da27"
+    },
+    "assets/sound.h": {
+      "bytes": 15952,
+      "sha256": "18fdafeec5eb35a0cc5fb0a3ec6d6eb2bfe2ea2feac91c11cc7fd62260f9fb55"
+    },
+    "assets/sprites.h": {
+      "bytes": 39960,
+      "sha256": "68614b4498e20880abdafd168e2e9d044ae68cbc545d3074c21faaeae119b2b0"
+    },
+    "assets/tables.inc": {
+      "bytes": 61863,
+      "sha256": "a92a062628e4fe3e5542cf323114e7619ca3eb3f594b3995bf7ec1b4f612c405"
+    },
+    "assets/tiles.h": {
+      "bytes": 51833,
+      "sha256": "5c06835cc1781aaa9d0572d01206f36fbf453bc5ec23665a9fdb952d0e9d9aa1"
+    },
+    "assets/tiles.inc": {
+      "bytes": 49233,
+      "sha256": "dfe9561e4e4d10074dfcaf0882f7e12bdd8489670d1ce29eb795a170505a0185"
+    },
+    "assets/tunes.inc": {
+      "bytes": 16041,
+      "sha256": "de36f59418d9eb597b885301cec72ec40601419982c78029af47e8ed0f37b346"
+    }
+  }
+}
